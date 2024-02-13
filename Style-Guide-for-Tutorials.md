@@ -1,9 +1,4 @@
----
-title: Style Guide for Tutorials and Base Camp
-description: Learn how to adhere to the style guide for tutorials and Base Camp content.
-keywords: [tutorial, guide, style guide]
-hide_table_of_contents: false
----
+# Style Guide for Tutorials and Base Camp
 
 This document is a guide for writing content for within Base Camp, and tutorials under the `Guides` of the docs site. While not a rigid set of rules, all content within the above sections should adhere to it as much as possible.
 
