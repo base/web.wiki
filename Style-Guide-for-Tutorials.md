@@ -21,7 +21,7 @@ These guidelines are **not** for traditional documentation.
 - Writers may chose to use 1 or 2 spaces after a period as both are rendered the same in html. Enabling format-on save is recommended, which will shorten them to 1 space
 - Lists
   - We use dashes for lists, which Docusaurus converts to round bullets
-    Lists do not have a period at the end of the only, or last sentence
+  - Lists do not have a period at the end of the only, or last sentence
   - Use numbered lists when items are a part of an ordered series. Use the number **1** for each item. Doing so will render the correct number automatically and ensure that changes to the list don't break the numbering
 - Use an external tool to find and correct spelling and grammar errors before submitting a PR. Code editor plugins are helpful, but generally deficient
 - Types of emphasis:
