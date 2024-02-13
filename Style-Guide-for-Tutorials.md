@@ -10,7 +10,7 @@ These guidelines are **not** for traditional documentation.
 - Write [inclusively] and for an international audience
 - Write and produce video with a collaborative point of view. Generally, you should speak to the reader and instruct them with **you**, saving **we** for the point of the view of the authors
   - **Good:** Next, you'll need to add a function to fetch the data from the server.
-  - **Bad:**: Next, we'll need to add a function to fetch the data from the server.
+  - **Bad:** Next, we'll need to add a function to fetch the data from the server.
   - **Good:** You'll want to be careful that the API call doesn't timeout. We've found that under 5 seconds is safe, but were unable to find a documented source to confirm.
 - Change is constant. Write about how things are **now**. When they change, update them!
 - It's not enough to list simply **what** to do to accomplish a task. Explain **why** and teach **how** to find this out. Link to docs and primary sources as often as possible. If it's not documented, document it!
